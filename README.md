@@ -28,6 +28,8 @@ The server exposes an admin interface to allow an operator to send text for disp
 
 [Network transport upgrade plan](docs/transport-migration.md) proposes bringing LED-stack’s distributed video, show timing and delta delivery into Mementum while retaining the original text protocol.
 
+[Internet-addressable displays and the distributed exhibition network](docs/distributed-exhibition-network.md) explores how a host could lend a display to successive exhibitions through a private tunnel.
+
 Clients show the same message at the same instant using a master-sequencer model:
 
 - **Shared clock:** the server's `millis()` is the reference. Each client estimates an
